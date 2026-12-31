@@ -24,7 +24,7 @@ cargo build --release
 ```bash
 sudo apt update
 sudo apt install -y build-essential pkg-config clang libclang-dev \
-  libavcodec-dev libavutil-dev libgl1-mesa-dev libx11-dev libxkbcommon-dev \
+  libavcodec-dev libavformat-dev libavutil-dev libgl1-mesa-dev libx11-dev libxkbcommon-dev \
   libwayland-dev android-tools-adb
 
 cargo build --release
